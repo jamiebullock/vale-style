@@ -1,0 +1,8 @@
+extends: existence
+message: "'%s' reports something that does not happen as an action. Say what happens, or negate the verb."
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - '\b(?!(?:does|is|was|has|says|means|returns|matches|contains|costs|adds|leaves|unless|this|its|as|always|perhaps|plus|across|thus|cases|need|indeed)\b)[a-z]+(?:s|ed) nothing\b(?! (?:is|are|was|were|has|had|will|would|can|could|should|may|might|must|happens|happened|changes|changed|remains|exists|needs|more needs|else needs)\b)'
+  - '\b(?:adds|leaves) nothing\b(?! (?:to|for|but|behind)\b)'

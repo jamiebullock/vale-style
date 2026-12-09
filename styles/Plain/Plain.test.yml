@@ -64,3 +64,28 @@
     The colour of ex_mean on x86 follows the behaviour of two FFTs, and one word is mispelt.
   want: |
     1:81:Plain.Spelling:'mispelt' is not in the dictionary.
+
+- name: an action with nothing as its object is reported
+  rule: Nothing.yml
+  input: |
+    The call returns false, and registers nothing, when the address is taken.
+  want: |
+    1:29:Plain.Nothing:'registers nothing' reports something that does not happen as an action. Say what happens, or negate the verb.
+
+- name: a past action with nothing as its object is reported
+  rule: Nothing.yml
+  input: |
+    The second pass removed nothing from the table.
+  contains: "Plain.Nothing"
+
+- name: adds nothing with no complement is reported
+  rule: Nothing.yml
+  input: |
+    A second call with the same key adds nothing.
+  contains: "Plain.Nothing"
+
+- name: does nothing, a statement of fact and nothing as a subject pass
+  rule: Nothing.yml
+  input: |
+    The call does nothing when the index is out of range. A reversed range matches nothing, and the function returns nothing. In the other cases nothing is written. The comment adds nothing to the code and leaves nothing to chance.
+  want: ""
