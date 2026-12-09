@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.3.0] - 2026-12-09
+
+### Added
+
+- Add `Plain.Nothing`, a warning for an action stated with `nothing` as its object ([#5](https://github.com/jamiebullock/vale-style/pull/5))
+
 ## [0.2.0] - 2026-11-11
 
 ### Changed
@@ -15,5 +21,6 @@
 
 _First release._
 
+[0.3.0]: https://github.com/jamiebullock/vale-style/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/jamiebullock/vale-style/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/jamiebullock/vale-style/releases/tag/v0.1.0
