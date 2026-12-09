@@ -147,3 +147,20 @@
   input: |
     Registers nothing when the address is taken.
   contains: "Plain.Nothing"
+
+- name: nothing as the last item of a list separated by slashes passes
+  rule: Nothing.yml
+  input: |
+    The choices are files / folders / nothing.
+  want: ""
+
+- name: a phrase that wraps inside a block comment is reported
+  rule: Nothing.yml
+  format: c
+  view: C
+  input: |
+    /* The call returns false and visits
+     * nothing when the address is taken.
+     */
+    int visit(void);
+  contains: "Plain.Nothing"

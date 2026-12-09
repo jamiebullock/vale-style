@@ -3,5 +3,5 @@ message: "'%s' reports something that does not happen as an action. Say what hap
 level: warning
 nonword: true
 tokens:
-  - '\b(?!(?i:does|is|was|has|says|means|returns|returned|matches|matched|contains|contained|costs|adds|added|leaves|unless|this|its|as|always|perhaps|plus|across|thus|cases|need|indeed)\b)[A-Za-z]+(?:s|ed)[\s/*]+nothing\b(?![\s/*]+(?:(?:is|are|was|were)(?![\s/*]+(?:a|an|the)\b)|has|had|will|would|can|could|should|may|might|must|happens|happened|changes|changed|remains|exists|needs|more needs|else needs)\b)'
-  - '\b(?i:adds|added|leaves)[\s/*]+nothing\b(?![\s/*]+(?:to|for|but|behind)\b)'
+  - '\b(?!(?i:does|is|was|has|says|means|returns|returned|matches|matched|contains|contained|costs|adds|added|leaves|unless|this|its|as|always|perhaps|plus|across|thus|cases|need|indeed)\b)[A-Za-z]+(?:s|ed)(?:[ \t]+|[ \t]*\r?\n[ \t/*]*)nothing\b(?!(?:[ \t]+|[ \t]*\r?\n[ \t/*]*)(?:(?:is|are|was|were)(?!(?:[ \t]+|[ \t]*\r?\n[ \t/*]*)(?:a|an|the)\b)|has|had|will|would|can|could|should|may|might|must|happens|happened|changes|changed|remains|exists|needs|more needs|else needs)\b)'
+  - '\b(?i:adds|added|leaves)(?:[ \t]+|[ \t]*\r?\n[ \t/*]*)nothing\b(?!(?:[ \t]+|[ \t]*\r?\n[ \t/*]*)(?:to|for|but|behind)\b)'
