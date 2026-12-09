@@ -1,0 +1,7 @@
+extends: existence
+message: "'%s' reports something that does not happen as an action. Say what happens, or negate the verb."
+level: warning
+nonword: true
+tokens:
+  - '\b(?<!\b(?i:the|these|those|both|all|some|most|many|other|such|few|several|any|no|two|three|four|its|their|our|your|each|every)[ \t]+)(?!(?i:does|is|was|has|holds|knows|says|means|returns|returned|matches|matched|contains|contained|costs|adds|added|leaves|unless|this|its|as|always|sometimes|perhaps|besides|afterwards|towards|nonetheless|nevertheless|regardless|plus|across|thus|cases|need|indeed)\b)[A-Za-z]+(?:s|ed)(?:[ \t]+|[ \t]*\r?\n[ \t/*]*)nothing\b(?!(?:[ \t]+|[ \t]*\r?\n[ \t/*]*)(?:(?:is|are|was|were)(?!(?:[ \t]+|[ \t]*\r?\n[ \t/*]*)(?:a|an|the)\b)|has|had|will|would|can|could|should|may|might|must|happens|happened|changes|changed|remains|exists|works|worked|runs|needs|more needs|else needs)\b)'
+  - '\b(?i:adds|added|leaves)(?:[ \t]+|[ \t]*\r?\n[ \t/*]*)nothing\b(?!(?:[ \t]+|[ \t]*\r?\n[ \t/*]*)(?:to|for|but|behind)\b)'

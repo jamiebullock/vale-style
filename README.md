@@ -51,7 +51,7 @@ In C and C++ files and in `*.tengo` scripts the Plain and Comments rules read th
 
 | Style | Rules |
 | --- | --- |
-| Plain | ASCII only, British spelling, no repeated word, no metaphor or filler, no qualifier of candour, no tool attribution, no reference to planning material. Two warnings: a statement defined against an alternative, and a claim about use in the field |
+| Plain | ASCII only, British spelling, no repeated word, no metaphor or filler, no qualifier of candour, no tool attribution, no reference to planning material. Three warnings: a statement defined against an alternative, a claim about use in the field, and an action reported with `nothing` as its object, such as `registers nothing` |
 | Changelog | The format under [Changelog format](#changelog-format) |
 | Comments | Block comments in C, no issue or pull request reference, and a warning for change history |
 | Licence | The header under [Licence header](#licence-header) |
