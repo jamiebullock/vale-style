@@ -171,14 +171,26 @@
     Sometimes nothing works. In both modes nothing runs, and in the other cases nothing changed.
   want: ""
 
-- name: holds nothing is a statement of fact
+- name: holds nothing and knows nothing are statements of fact
   rule: Nothing.yml
   input: |
-    The buffer holds nothing.
+    The buffer holds nothing. The printer knows nothing about the type.
   want: ""
 
 - name: an object before a conjunction that ends in s is reported
   rule: Nothing.yml
   input: |
     The call registers nothing unless the address is free.
+  contains: "Plain.Nothing"
+
+- name: an object that a modifier follows is reported
+  rule: Nothing.yml
+  input: |
+    The logger records nothing unexpected.
+  contains: "Plain.Nothing"
+
+- name: an object that an adverb ending in s follows is reported
+  rule: Nothing.yml
+  input: |
+    The logger records nothing regardless of the flag.
   contains: "Plain.Nothing"
