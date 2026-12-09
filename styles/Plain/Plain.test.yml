@@ -101,3 +101,49 @@
   input: |
     The second call added nothing.
   contains: "Plain.Nothing"
+
+- name: an object that the predicate of the main clause follows is reported
+  rule: Nothing.yml
+  input: |
+    The fact that the logger records nothing is a problem.
+  contains: "Plain.Nothing"
+
+- name: a phrase that wraps to the next line is reported
+  rule: Nothing.yml
+  input: |
+    The call returns false and registers
+    nothing when the address is taken.
+  contains: "Plain.Nothing"
+
+- name: a phrase that wraps to the next line of a comment is reported
+  rule: Nothing.yml
+  format: cpp
+  view: C
+  input: |
+    /// The call returns false and registers
+    /// nothing when the address is taken.
+    int add(void);
+  contains: "Plain.Nothing"
+
+- name: a complement on the next line passes
+  rule: Nothing.yml
+  input: |
+    The comment adds nothing
+    to the code.
+  want: ""
+
+- name: a sentence that opens with Nothing after an unpunctuated line passes
+  rule: Nothing.yml
+  format: cpp
+  view: C
+  input: |
+    // Read the header bytes
+    // Nothing to do for an empty file
+    int read(void);
+  want: ""
+
+- name: a sentence that opens with the verb is reported
+  rule: Nothing.yml
+  input: |
+    Registers nothing when the address is taken.
+  contains: "Plain.Nothing"
