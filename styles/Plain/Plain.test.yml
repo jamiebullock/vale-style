@@ -164,3 +164,21 @@
      */
     int visit(void);
   contains: "Plain.Nothing"
+
+- name: nothing as the subject of a verb in the same clause passes
+  rule: Nothing.yml
+  input: |
+    Sometimes nothing works. In both modes nothing runs, and in the other cases nothing changed.
+  want: ""
+
+- name: holds nothing is a statement of fact
+  rule: Nothing.yml
+  input: |
+    The buffer holds nothing.
+  want: ""
+
+- name: an object before a conjunction that ends in s is reported
+  rule: Nothing.yml
+  input: |
+    The call registers nothing unless the address is free.
+  contains: "Plain.Nothing"
