@@ -89,3 +89,15 @@
   input: |
     The call does nothing when the index is out of range. A reversed range matches nothing, and the function returns nothing. In the other cases nothing is written. The comment adds nothing to the code and leaves nothing to chance.
   want: ""
+
+- name: the past tense of an accepted statement of fact passes
+  rule: Nothing.yml
+  input: |
+    The function returned nothing, the pattern matched nothing and the file contained nothing. The second pass added nothing to the table.
+  want: ""
+
+- name: added nothing with no complement is reported
+  rule: Nothing.yml
+  input: |
+    The second call added nothing.
+  contains: "Plain.Nothing"
