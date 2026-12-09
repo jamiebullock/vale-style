@@ -4,7 +4,7 @@
 
 ### Added
 
-- Add `Plain.Nothing`, a warning for an action stated with `nothing` as its object ([#5](https://github.com/jamiebullock/vale-style/pull/5))
+- Add `Plain.Nothing`, a warning for phrases such as `registers nothing` and `removed nothing` ([#5](https://github.com/jamiebullock/vale-style/pull/5))
 
 ## [0.2.0] - 2026-11-11
 
